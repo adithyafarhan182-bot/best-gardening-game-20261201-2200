@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sunroot Hollow — a tiny gardening game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b2118;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    cursor: crosshair;
+    background: #bfe3c0;
+  }
+  #help {
+    color: #f3e6c8;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    max-width: 1280px;
+  }
+  #help b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="help">
+    <b>How to play:</b> Hoe [1] tills grass · click a seed, then a tilled bed to plant ·
+    Watering can [8] waters · Hand [9] picks ripe crops &amp; pulls weeds · Shovel [0] clears a plot ·
+    <b>Enter</b> ends the day (crops grow overnight on wet soil) · <b>M</b> mutes sound ·
+    Sell your harvest, buy seeds, and earn <b>1200 coins</b> before the 28-day Harvest Festival ends.
+    Rainy days water every bed for free. Each season pays +50% for one crop.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
